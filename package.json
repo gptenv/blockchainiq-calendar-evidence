@@ -1,0 +1,18 @@
+{
+  "name": "blockchainiq-calendar-evidence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "calendar": "node cli.mjs"
+  },
+  "dependencies": {
+    "@x402/core": "2.32.0",
+    "@x402/evm": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "ai": "7.0.184",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  }
+}
